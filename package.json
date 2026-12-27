@@ -1,0 +1,16 @@
+{
+  "name": "logseq-ppt-outline",
+  "version": "1.0.0",
+  "description": "Turn the current Logseq page into a plain-text slide outline: headings become slides, blocks become bullets.",
+  "main": "index.html",
+  "author": "Jimmy",
+  "license": "MIT",
+  "homepage": "https://aippt.org/text-to-ppt",
+  "repository": { "type": "git", "url": "https://github.com/dunwar/logseq-ppt-outline" },
+  "scripts": { "test": "node outline.test.js" },
+  "logseq": {
+    "id": "logseq-ppt-outline",
+    "title": "PPT Outline",
+    "icon": "./icon.png"
+  }
+}
